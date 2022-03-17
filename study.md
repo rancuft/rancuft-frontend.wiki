@@ -54,6 +54,8 @@ input에서는 `:after`과 `:before` 사용이 안 된다.
     border-width: 7.5px;
   }
 ```
+border-left-color를 방향 따라 바꿔주면 된다. <br>
+삼각형 뾰족한 부분이 오른쪽이길 바라면 border-right-color을 하면 된다. 
 
 ---
 
