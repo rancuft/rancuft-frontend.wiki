@@ -61,3 +61,16 @@ border-left-color를 방향 따라 바꿔주면 된다. <br>
 
 ### 반응형 웹이란
 반응형 웹을 만들고 싶었다. 원래는 웹앱을 만들려 했지만 아무리 생각해도 반응형 웹이 더 멋지고 편했다. 예시로는 자가진단 사이트를 들 수 있다.
+
+### 깔끔히
+![image](https://user-images.githubusercontent.com/66874658/158994522-9cc54fce-36d4-4f55-9096-c73f6905dd3b.png)
+
+하려고 호출부에서 미디어 쿼리를 작성했더니
+```
+src\container\Login.js
+  Line 5:18:  React Hook "useMediaQuery" cannot be called at the top level. React Hooks must be called in a React function component or a custom React Hook function  react-hooks/rules-of-hooks
+  Line 8:16:  React Hook "useMediaQuery" cannot be called at the top level. React Hooks must be called in a React function component or a custom React Hook function  react-hooks/rules-of-hooks
+
+Search for the keywords to learn more about each error.
+```
+최상단에서 userMediaQuery를 호출할 수 없다는오류가났다. 어카지 ㅠ
